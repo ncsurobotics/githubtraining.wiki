@@ -13,4 +13,4 @@
 `$ sudo apt install git-all`
 
 ## How to Install Git on Windows
-	Follow the instructions on [this article](https://www.linode.com/docs/development/version-control/how-to-install-git-on-linux-mac-and-windows/) to install Git on Windows.
+	Follow the instructions in this [article](https://www.linode.com/docs/development/version-control/how-to-install-git-on-linux-mac-and-windows/) to install Git on Windows.
