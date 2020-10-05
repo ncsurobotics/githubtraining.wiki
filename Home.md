@@ -4,11 +4,11 @@ Follow this guide in order to learn how to use GitHub. Using this guide clone th
 
 Here is a breakdown of the GitHub Training Doc...
 
-## What is GitHub?
-## How to Install Git on Linux
-## How to Clone A Git Repository Using the Browser
-## How to Update Your Local Repo
-## How to Make a New Branch
-## How to Make Commits
-## How to Make Pull Requests
-## Git Commands
+## [What is GitHub?](#What-is-GitHub?)
+## [How to Install Git](#How-to-Install-Git)
+## [How to Clone A Git Repository Using the Browser](#How-to-Clone-A-Git-Repository-Using-the-Browser)
+## [How to Update Your Local Repo](#How-to-Update-Your-Local-Repo)
+## [How to Make a New Branch](#How-to-Make-a-New-Branch)
+## [How to Make Commits](#How-to-Make-Commits)
+## [How to Make Pull Requests](#How-to-Make-Pull-Requests)
+## [Git Commands](#Git-Commands)
