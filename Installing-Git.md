@@ -1,4 +1,4 @@
-### How to Install Git on Linux
+## How to Install Git on Linux
 
 **Step 1:** Check to see if you have git installed already.
 	
