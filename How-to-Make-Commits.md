@@ -6,6 +6,7 @@ Stage your edits made to a file by entering “git add .”
 ![GitHub Image 16](https://user-images.githubusercontent.com/47725561/95115003-ccb2ae80-0712-11eb-9bc0-58854ec8a39c.png)
 
 Check if your edits have been staged by entering “git status”. If “changes to be committed:” is there and the files changed are in green you are ready to go.
+
 ![GitHub Image 17](https://user-images.githubusercontent.com/47725561/95115084-e81db980-0712-11eb-9266-b0e8c4d2d874.png)
 
 Commit your changes to GitHub by entering ‘git commit -m “sentence describing changes made.”’.
